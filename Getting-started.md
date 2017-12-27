@@ -2,7 +2,7 @@
 The easiest way to configure a model is through configuration files.
 
 ## From configuration files
-There are 3 types of configuration files required to start your model. The first one contains the general settings of the model, like the model name. If the names of the other two configuration file names are included these files are loaded. The second configuration file includes the model physical parameters which depend on the type of physical model you want to fit. The third configuration file includes the setup of you radiative transfer code.
+There are 3 types of configuration files required to start your model. The first one contains the general settings of the model, like the model name. If the names of the other two configuration file names are included these files are loaded. The second configuration file includes the model physical parameters which depend on the type of physical model you want to fit. The third configuration file includes the setup of your radiative transfer code.
 
 To create a model from a configuration file:
 ```python
