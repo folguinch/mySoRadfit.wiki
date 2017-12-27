@@ -16,12 +16,15 @@ model = Model('model_name', config=config)
 ```
 The `model_name` is optional and takes precedence over the model name in the configuration file.
 
-A basic configuration file should include the following
+The model configuration should include a section for each source in the model with its location. Each source can have its own `param` configuration file. A basic configuration file should include the following:
 ```cfg
 [DEFAULT]
 name = model_name
 setup = setup.cfg
 params = params.cfg
+
+[source]
+loc = 0 0 0
 ```
 
 Examples of configuration files can be found in the `config` directory.
